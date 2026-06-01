@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Dealership AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>AI Car Valuation</h2>
+        <p>Enter vehicle details for an instant market estimate.</p>
+        
+        <form id="carForm">
+            <select id="make" required>
+                <option value="" disabled selected>Select Car Brand</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Honda">Honda</option>
+                <option value="Ford">Ford</option>
+                <option value="BMW">BMW</option>
+                <option value="Maruti Suzuki">Maruti Suzuki</option>
+                <option value="Hyundai">Hyundai</option>
+                <option value="Tata">Tata</option>
+                <option value="Mahindra">Mahindra</option>
+                <select id="make" required></select>
+            </select>
+            
+            <input type="number" id="year" placeholder="Year (e.g., 2021)" required>
+            <input type="number" id="mileage" placeholder="Mileage (in km)" required>
+            
+            <button type="submit">Calculate Value</button>
+        </form>
+
+        <div id="resultBox" class="hidden">
+            <h3>Estimated Value</h3>
+            <h1 id="priceUsd"></h1>
+            <h2 id="priceInr" style="color: #555;"></h2>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

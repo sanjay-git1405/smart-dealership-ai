@@ -1,0 +1,77 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* 1. Set the Lamborghini Background */
+    background-image: url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* 2. Add a slight dark tint so the background isn't too blinding */
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: overlay;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    /* 3. The Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.1); /* Very transparent white */
+    backdrop-filter: blur(12px);          /* Blurs the car behind the card */
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle glossy border */
+    
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    width: 450px;
+    text-align: center;
+    color: white; /* Change all text to white */
+}
+
+h2 { color: #ffffff; margin-bottom: 5px; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+p { color: #e0e0e0; font-size: 14px; margin-bottom: 25px; }
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    /* Semi-transparent dark inputs */
+    background: rgba(0, 0, 0, 0.3); 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Fix dropdown options so they are readable when clicked */
+option {
+    background-color: #2c3e50; 
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #e74c3c; /* A sporty red button */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+}
+
+button:hover { background-color: #c0392b; }
+
+.hidden { display: none; }
+#resultBox { margin-top: 25px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.2); }
+#priceUsd { color: #2ecc71; margin: 10px 0 5px 0; font-size: 32px; text-shadow: 0 2px 5px rgba(0,0,0,0.5); }
+#priceInr { color: #bdc3c7; margin: 0; font-size: 20px; font-weight: normal; }
